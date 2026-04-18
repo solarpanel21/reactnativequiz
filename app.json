@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "quiz3",
+    "slug": "quiz3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
